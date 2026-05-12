@@ -1,0 +1,161 @@
+[
+  {
+    "id": 0,
+    "username": "admin",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.uBmwam1qpyhHeIaIt/wsQkG/2TcZYIm",
+    "role": "admin",
+    "name": "Rahbar",
+    "department": null,
+    "icon": "👔"
+  },
+  {
+    "id": 1,
+    "username": "bolim1",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Harakat xavfsizligi (URB)",
+    "department": 1,
+    "departmentName": "Harakat xavfsizligi (URB)",
+    "icon": "🛡️"
+  },
+  {
+    "id": 2,
+    "username": "bolim2",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Tashish va bekat ishlari",
+    "department": 2,
+    "departmentName": "Tashish va bekat ishlari",
+    "icon": "🚉"
+  },
+  {
+    "id": 3,
+    "username": "bolim3",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Yuk va tijorat",
+    "department": 3,
+    "departmentName": "Yuk va tijorat",
+    "icon": "📦"
+  },
+  {
+    "id": 4,
+    "username": "bolim4",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Hisob va statistika",
+    "department": 4,
+    "departmentName": "Hisob va statistika",
+    "icon": "📈"
+  },
+  {
+    "id": 5,
+    "username": "bolim5",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Mehnat muhofazasi",
+    "department": 5,
+    "departmentName": "Mehnat muhofazasi",
+    "icon": "👷"
+  },
+  {
+    "id": 6,
+    "username": "bolim6",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Xodimlar va ijtimoiy masalalar",
+    "department": 6,
+    "departmentName": "Xodimlar va ijtimoiy masalalar",
+    "icon": "👥"
+  },
+  {
+    "id": 7,
+    "username": "bolim7",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Raqamlashtirish",
+    "department": 7,
+    "departmentName": "Raqamlashtirish",
+    "icon": "💻"
+  },
+  {
+    "id": 8,
+    "username": "bolim8",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Marketing",
+    "department": 8,
+    "departmentName": "Marketing",
+    "icon": "📢"
+  },
+  {
+    "id": 9,
+    "username": "bolim9",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Lokomotiv xo'jaligi",
+    "department": 9,
+    "departmentName": "Lokomotiv xo'jaligi",
+    "icon": "🚂"
+  },
+  {
+    "id": 10,
+    "username": "bolim10",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Vagon xo'jaligi",
+    "department": 10,
+    "departmentName": "Vagon xo'jaligi",
+    "icon": "🚃"
+  },
+  {
+    "id": 11,
+    "username": "bolim11",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Yo'l xo'jaligi",
+    "department": 11,
+    "departmentName": "Yo'l xo'jaligi",
+    "icon": "🛤️"
+  },
+  {
+    "id": 12,
+    "username": "bolim12",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Signallashtirish va aloqa xo'jaligi",
+    "department": 12,
+    "departmentName": "Signallashtirish va aloqa xo'jaligi",
+    "icon": "📡"
+  },
+  {
+    "id": 13,
+    "username": "bolim13",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Elektr ta'minoti xo'jaligi",
+    "department": 13,
+    "departmentName": "Elektr ta'minoti xo'jaligi",
+    "icon": "⚡"
+  },
+  {
+    "id": 14,
+    "username": "bolim14",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Moliya bo'limi",
+    "department": 14,
+    "departmentName": "Moliya bo'limi",
+    "icon": "💰"
+  },
+  {
+    "id": 15,
+    "username": "bolim15",
+    "password": "$2a$10$cWwQlNqvtSyn8F9bdg/Vr.M8twunKDi1YS.iB4ui7Yc7vG/cFcX0y",
+    "role": "user",
+    "name": "Iqtisod bo'limi",
+    "department": 15,
+    "departmentName": "Iqtisod bo'limi",
+    "icon": "📊"
+  }
+]
